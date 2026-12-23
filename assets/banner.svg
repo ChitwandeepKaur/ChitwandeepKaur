@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-labelledby="title desc">
+  <title id="title">Chitwandeep Kaur Palne</title>
+  <desc id="desc">Software Engineer, Backend, Full Stack and Applied AI. Somewhere between logic and creativity.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#171B2B"/>
+      <stop offset="1" stop-color="#25233D"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1098" height="298" rx="25" fill="url(#bg)" stroke="#34354D" stroke-width="2"/>
+  <path d="M30 0H1070Q1100 0 1100 30" fill="none" stroke="#8775D9" stroke-width="4"/>
+  <g opacity=".44" stroke="#8775D9" fill="none" stroke-width="1.5">
+    <rect x="40" y="42" width="28" height="28" rx="6"/><rect x="75" y="42" width="28" height="28" rx="6"/>
+    <rect x="40" y="77" width="28" height="28" rx="6"/><rect x="75" y="77" width="28" height="28" rx="6" fill="#8775D9" fill-opacity=".24"/>
+    <rect x="997" y="195" width="28" height="28" rx="6"/><rect x="1032" y="195" width="28" height="28" rx="6"/>
+    <rect x="997" y="230" width="28" height="28" rx="6" fill="#55B6B0" fill-opacity=".28"/><rect x="1032" y="230" width="28" height="28" rx="6"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="550" y="60" fill="#B5A7F8" font-size="18" font-weight="600" letter-spacing="4">HELLO, WORLD!</text>
+    <text x="550" y="119" fill="#F0EDF8" font-size="43" font-weight="700">I'm Chitwandeep Kaur Palne</text>
+    <text x="550" y="161" fill="#B5A7F8" font-size="21" font-weight="500">Software Engineer  ·  Backend  ·  Full Stack  ·  Applied AI</text>
+    <text x="550" y="204" fill="#76D1CB" font-size="21" font-style="italic">Somewhere between logic and creativity.</text>
+    <path d="M502 227H598" stroke="#8B77D9" stroke-width="2" stroke-linecap="round"/>
+    <text x="550" y="260" fill="#CFCCDF" font-size="17">ASU Graduate  ·  Phoenix, Arizona</text>
+  </g>
+</svg>
