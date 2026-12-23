@@ -127,7 +127,7 @@ Have an interesting project, a challenging engineering problem, a book recommend
 
 I'd love to hear from you! 💌
 
-<p align="center"><a href="https://www.linkedin.com/in/chitwandeepkaurpalne/"><img src="assets/contact/linkedin.svg" alt="LinkedIn" width="118" height="36" /></a> &nbsp; <a href="mailto:chitwandeepkaurpalne@gmail.com"><img src="https://img.shields.io/badge/Email%20me-902F3B?style=flat-square&amp;logo=gmail&amp;logoColor=FFDAD9" alt="Email me" height="36" /></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/chitwandeepkaurpalne/"><img src="assets/contact/linkedin.svg" alt="LinkedIn" width="118" height="36" /></a> &nbsp; <a href="mailto:chitwandeepkaurpalne@gmail.com"><img src="assets/contact/email-me.svg" alt="Email me" width="118" height="36" /></a></p>
 
 ---
 
