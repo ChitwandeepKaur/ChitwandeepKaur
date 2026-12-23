@@ -83,7 +83,7 @@ Contrary to what my terminal might suggest, I do have interests outside technolo
       </a>
     </td>
     <td valign="middle">
-      <sub>CURRENTLY READING</sub>
+      <sub>ON MY READING LIST</sub>
       <br /><br />
       <strong>How to Be a Bawse: A Guide to Conquering Life</strong>
       <br />
