@@ -3,9 +3,7 @@
 
   <br />
 
-  <a href="https://www.linkedin.com/in/chitwandeepkaurpalne/">
-    <img src="https://img.shields.io/badge/LinkedIn-355D84?style=flat&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
+  <a href="https://www.linkedin.com/in/chitwandeepkaurpalne/"><img src="assets/contact/linkedin.svg" alt="LinkedIn" width="118" height="36" /></a>
 
   <p><em>Some puzzles come with a stack trace. Others come with a Sudoku grid. I happen to enjoy both.</em></p>
 </div>
@@ -35,55 +33,27 @@ For me, the interesting part isn't just getting something to work. It's understa
 
 **Programming languages**
 
-<img alt="Python" src="https://img.shields.io/badge/Python-17365B?style=flat&amp;logo=python&amp;logoColor=C6E2FF" />
-<img alt="Java" src="https://img.shields.io/badge/Java-17365B?style=flat&amp;logo=openjdk&amp;logoColor=C6E2FF" />
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-17365B?style=flat&amp;logo=javascript&amp;logoColor=C6E2FF" />
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-17365B?style=flat&amp;logo=typescript&amp;logoColor=C6E2FF" />
-<img alt="SQL" src="https://img.shields.io/badge/SQL-17365B?style=flat" />
-<img alt="Go" src="https://img.shields.io/badge/Go-17365B?style=flat&amp;logo=go&amp;logoColor=C6E2FF" />
-<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-17365B?style=flat&amp;logo=cplusplus&amp;logoColor=C6E2FF" />
+<p><img src="assets/chips/python.svg" alt="Python" width="84" height="28" /> &nbsp; <img src="assets/chips/java.svg" alt="Java" width="68" height="28" /> &nbsp; <img src="assets/chips/javascript.svg" alt="JavaScript" width="103" height="28" /> &nbsp; <img src="assets/chips/typescript.svg" alt="TypeScript" width="105" height="28" /> &nbsp; <img src="assets/chips/sql.svg" alt="SQL" width="46" height="28" /> &nbsp; <img src="assets/chips/go.svg" alt="Go" width="59" height="28" /> &nbsp; <img src="assets/chips/cpp.svg" alt="C++" width="71" height="28" /></p>
 
 **Backend engineering**
 
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-19452D?style=flat&amp;logo=nodedotjs&amp;logoColor=B6F5CD" />
-<img alt="Express.js" src="https://img.shields.io/badge/Express.js-19452D?style=flat&amp;logo=express&amp;logoColor=B6F5CD" />
-<img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-19452D?style=flat&amp;logo=springboot&amp;logoColor=B6F5CD" />
-<img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-19452D?style=flat" />
-<img alt="JWT" src="https://img.shields.io/badge/JWT-19452D?style=flat&amp;logo=jsonwebtokens&amp;logoColor=B6F5CD" />
-<img alt="OAuth 2.0" src="https://img.shields.io/badge/OAuth%202.0-19452D?style=flat" />
+<p><img src="assets/chips/node-js.svg" alt="Node.js" width="87" height="28" /> &nbsp; <img src="assets/chips/express-js.svg" alt="Express.js" width="103" height="28" /> &nbsp; <img src="assets/chips/spring-boot.svg" alt="Spring Boot" width="113" height="28" /> &nbsp; <img src="assets/chips/rest-apis.svg" alt="REST APIs" width="82" height="28" /> &nbsp; <img src="assets/chips/jwt.svg" alt="JWT" width="65" height="28" /> &nbsp; <img src="assets/chips/oauth-2-0.svg" alt="OAuth 2.0" width="83" height="28" /></p>
 
 **Frontend development**
 
-<img alt="React" src="https://img.shields.io/badge/React-392755?style=flat&amp;logo=react&amp;logoColor=E1C9FF" />
-<img alt="Angular" src="https://img.shields.io/badge/Angular-392755?style=flat&amp;logo=angular&amp;logoColor=E1C9FF" />
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-392755?style=flat&amp;logo=nextdotjs&amp;logoColor=E1C9FF" />
-<img alt="HTML5" src="https://img.shields.io/badge/HTML5-392755?style=flat&amp;logo=html5&amp;logoColor=E1C9FF" />
-<img alt="CSS3" src="https://img.shields.io/badge/CSS3-392755?style=flat&amp;logo=css&amp;logoColor=E1C9FF" />
-<img alt="D3.js" src="https://img.shields.io/badge/D3.js-392755?style=flat&amp;logo=d3&amp;logoColor=E1C9FF" />
+<p><img src="assets/chips/react.svg" alt="React" width="76" height="28" /> &nbsp; <img src="assets/chips/angular.svg" alt="Angular" width="89" height="28" /> &nbsp; <img src="assets/chips/next-js.svg" alt="Next.js" width="84" height="28" /> &nbsp; <img src="assets/chips/html5.svg" alt="HTML5" width="84" height="28" /> &nbsp; <img src="assets/chips/css3.svg" alt="CSS3" width="74" height="28" /> &nbsp; <img src="assets/chips/d3-js.svg" alt="D3.js" width="73" height="28" /></p>
 
 **Databases & caching**
 
-<img alt="MySQL" src="https://img.shields.io/badge/MySQL-583018?style=flat&amp;logo=mysql&amp;logoColor=FFE0BD" />
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-583018?style=flat&amp;logo=postgresql&amp;logoColor=FFE0BD" />
-<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-583018?style=flat&amp;logo=mongodb&amp;logoColor=FFE0BD" />
-<img alt="Redis" src="https://img.shields.io/badge/Redis-583018?style=flat&amp;logo=redis&amp;logoColor=FFE0BD" />
-<img alt="OpenSearch" src="https://img.shields.io/badge/OpenSearch-583018?style=flat&amp;logo=opensearch&amp;logoColor=FFE0BD" />
+<p><img src="assets/chips/mysql.svg" alt="MySQL" width="84" height="28" /> &nbsp; <img src="assets/chips/postgresql.svg" alt="PostgreSQL" width="111" height="28" /> &nbsp; <img src="assets/chips/mongodb.svg" alt="MongoDB" width="100" height="28" /> &nbsp; <img src="assets/chips/redis.svg" alt="Redis" width="75" height="28" /> &nbsp; <img src="assets/chips/opensearch.svg" alt="OpenSearch" width="116" height="28" /></p>
 
 **Cloud & developer tools**
 
-<img alt="AWS Lambda" src="https://img.shields.io/badge/AWS%20Lambda-363640?style=flat&amp;logo=awslambda&amp;logoColor=F0EDF8" />
-<img alt="Docker" src="https://img.shields.io/badge/Docker-363640?style=flat&amp;logo=docker&amp;logoColor=F0EDF8" />
-<img alt="Git" src="https://img.shields.io/badge/Git-363640?style=flat&amp;logo=git&amp;logoColor=F0EDF8" />
-<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-363640?style=flat&amp;logo=githubactions&amp;logoColor=F0EDF8" />
-<img alt="Linux" src="https://img.shields.io/badge/Linux-363640?style=flat&amp;logo=linux&amp;logoColor=F0EDF8" />
-<img alt="Postman" src="https://img.shields.io/badge/Postman-363640?style=flat&amp;logo=postman&amp;logoColor=F0EDF8" />
+<p><img src="assets/chips/aws-lambda.svg" alt="AWS Lambda" width="122" height="28" /> &nbsp; <img src="assets/chips/docker.svg" alt="Docker" width="85" height="28" /> &nbsp; <img src="assets/chips/git.svg" alt="Git" width="60" height="28" /> &nbsp; <img src="assets/chips/github-actions.svg" alt="GitHub Actions" width="132" height="28" /> &nbsp; <img src="assets/chips/linux.svg" alt="Linux" width="75" height="28" /> &nbsp; <img src="assets/chips/postman.svg" alt="Postman" width="94" height="28" /></p>
 
 **AI & machine learning**
 
-<img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-17365B?style=flat&amp;logo=tensorflow&amp;logoColor=C6E2FF" />
-<img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-17365B?style=flat" />
-<img alt="NumPy" src="https://img.shields.io/badge/NumPy-17365B?style=flat&amp;logo=numpy&amp;logoColor=C6E2FF" />
-<img alt="Feature Engineering" src="https://img.shields.io/badge/Feature%20Engineering-17365B?style=flat" />
+<p><img src="assets/chips/tensorflow.svg" alt="TensorFlow" width="109" height="28" /> &nbsp; <img src="assets/chips/xgboost.svg" alt="XGBoost" width="74" height="28" /> &nbsp; <img src="assets/chips/numpy.svg" alt="NumPy" width="85" height="28" /> &nbsp; <img src="assets/chips/feature-engineering.svg" alt="Feature Engineering" width="144" height="28" /></p>
 
 *Currently learning: LangGraph, agentic AI and distributed systems.*
 
@@ -119,7 +89,7 @@ Contrary to what my terminal might suggest, I do have interests outside technolo
       <br />
       Lilly Singh
       <br /><br />
-      <img src="https://img.shields.io/badge/Currently%20reading-19452D?style=flat" alt="Currently reading" />
+      <img src="assets/status/currently-reading.svg" alt="Currently reading" width="127" height="28" />
     </td>
   </tr>
 </table>
@@ -140,7 +110,7 @@ Contrary to what my terminal might suggest, I do have interests outside technolo
       <br />
       <sub>Solve time: — &nbsp;|&nbsp; Mistakes: — &nbsp;|&nbsp; Hints used: —</sub>
       <br /><br />
-      <img src="https://img.shields.io/badge/Coming%20soon-363640?style=flat" alt="Coming soon" />
+      <img src="assets/status/coming-soon.svg" alt="Coming soon" width="101" height="28" />
       <br />
       Play Sudoku →
     </td>
@@ -157,9 +127,7 @@ Have an interesting project, a challenging engineering problem, a book recommend
 
 I'd love to hear from you!
 
-<a href="https://www.linkedin.com/in/chitwandeepkaurpalne/">
-  <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-355D84?style=flat&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-</a>
+<p><a href="https://www.linkedin.com/in/chitwandeepkaurpalne/"><img src="assets/contact/linkedin.svg" alt="LinkedIn" width="118" height="36" /></a> &nbsp; <a href="mailto:chitwandeepkaurpalne@gmail.com"><img src="assets/contact/email-me.svg" alt="Email me" width="123" height="36" /></a></p>
 
 ---
 

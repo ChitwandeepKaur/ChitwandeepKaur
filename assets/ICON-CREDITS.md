@@ -1,0 +1,1 @@
+Skill brand symbols are from [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0). Brand names and marks belong to their respective owners. Other icons and layouts were created for this profile.

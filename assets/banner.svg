@@ -21,6 +21,11 @@
     <text x="550" y="161" fill="#B5A7F8" font-size="21" font-weight="500">Software Engineer  ·  Backend  ·  Full Stack  ·  Applied AI</text>
     <text x="550" y="204" fill="#76D1CB" font-size="21" font-style="italic">Somewhere between logic and creativity.</text>
     <path d="M502 227H598" stroke="#8B77D9" stroke-width="2" stroke-linecap="round"/>
-    <text x="550" y="260" fill="#CFCCDF" font-size="17">ASU Graduate  ·  Phoenix, Arizona</text>
+    <text x="445" y="260" fill="#CFCCDF" font-size="17">ASU Graduate</text>
+    <text x="550" y="260" fill="#8B77D9" font-size="17">·</text>
+    <text x="665" y="260" fill="#CFCCDF" font-size="17">Phoenix, Arizona</text>
   </g>
+  <!-- Icons are part of the vector artwork for consistent rendering. -->
+  <g transform="translate(363 245)" stroke="#B5A7F8" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M1 6 10 2l9 4-9 4z"/><path d="M4 8v5c4 3 8 3 12 0V8M19 6v7"/></g>
+  <g transform="translate(574 244)" stroke="#76D1CB" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M10 20S3 13.5 3 8a7 7 0 0 1 14 0c0 5.5-7 12-7 12Z"/><circle cx="10" cy="8" r="2.3"/></g>
 </svg>
