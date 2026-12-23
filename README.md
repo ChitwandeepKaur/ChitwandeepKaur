@@ -5,14 +5,14 @@
 
   <a href="https://www.linkedin.com/in/chitwandeepkaurpalne/"><img src="assets/contact/linkedin.svg" alt="LinkedIn" width="118" height="36" /></a>
 
-  <p><em>Some puzzles come with a stack trace. Others come with a Sudoku grid. I happen to enjoy both.</em></p>
+  <p><em>🧠 Some puzzles come with a stack trace. Others come with a Sudoku grid. I happen to enjoy both.</em></p>
 </div>
 
 ---
 
 ## 👩‍💻 The human behind the code
 
-I'm a software engineer, an ASU Computer Science graduate, and a naturally curious person who likes figuring out how things work — and how they could work better.
+I'm a software engineer, an ASU Computer Science graduate, and a naturally curious person who likes figuring out how things work, and how they could work better.
 
 I've worked on backend services, payment integrations, databases and web applications. I enjoy the challenge of making complicated systems reliable on the inside and effortless to use on the outside.
 
@@ -22,42 +22,42 @@ For me, the interesting part isn't just getting something to work. It's understa
 
 ## 🔮 Currently running in the background
 
-- Exploring intelligent AI agents and applied machine learning.
-- Getting deeper into distributed systems and software architecture.
-- Building projects that challenge what I already know.
-- Finding new rabbit holes in computer science to disappear into.
+- 🤖 Exploring intelligent AI agents and applied machine learning.
+- ⚙️ Getting deeper into distributed systems and software architecture.
+- 🚀 Building projects that challenge what I already know.
+- 🔍 Finding new rabbit holes in computer science to disappear into.
 
 ---
 
 ## 🛠️ My technical toolkit
 
-**Programming languages**
+**💻 Programming languages**
 
 <p><img src="assets/chips/python.svg" alt="Python" width="84" height="28" /> &nbsp; <img src="assets/chips/java.svg" alt="Java" width="68" height="28" /> &nbsp; <img src="assets/chips/javascript.svg" alt="JavaScript" width="103" height="28" /> &nbsp; <img src="assets/chips/typescript.svg" alt="TypeScript" width="105" height="28" /> &nbsp; <img src="assets/chips/sql.svg" alt="SQL" width="46" height="28" /> &nbsp; <img src="assets/chips/go.svg" alt="Go" width="59" height="28" /> &nbsp; <img src="assets/chips/cpp.svg" alt="C++" width="71" height="28" /></p>
 
-**Backend engineering**
+**⚙️ Backend engineering**
 
 <p><img src="assets/chips/node-js.svg" alt="Node.js" width="87" height="28" /> &nbsp; <img src="assets/chips/express-js.svg" alt="Express.js" width="103" height="28" /> &nbsp; <img src="assets/chips/spring-boot.svg" alt="Spring Boot" width="113" height="28" /> &nbsp; <img src="assets/chips/rest-apis.svg" alt="REST APIs" width="82" height="28" /> &nbsp; <img src="assets/chips/jwt.svg" alt="JWT" width="65" height="28" /> &nbsp; <img src="assets/chips/oauth-2-0.svg" alt="OAuth 2.0" width="83" height="28" /></p>
 
-**Frontend development**
+**🖥️ Frontend development**
 
 <p><img src="assets/chips/react.svg" alt="React" width="76" height="28" /> &nbsp; <img src="assets/chips/angular.svg" alt="Angular" width="89" height="28" /> &nbsp; <img src="assets/chips/next-js.svg" alt="Next.js" width="84" height="28" /> &nbsp; <img src="assets/chips/html5.svg" alt="HTML5" width="84" height="28" /> &nbsp; <img src="assets/chips/css3.svg" alt="CSS3" width="74" height="28" /> &nbsp; <img src="assets/chips/d3-js.svg" alt="D3.js" width="73" height="28" /></p>
 
-**Databases & caching**
+**🗄️ Databases & caching**
 
 <p><img src="assets/chips/mysql.svg" alt="MySQL" width="84" height="28" /> &nbsp; <img src="assets/chips/postgresql.svg" alt="PostgreSQL" width="111" height="28" /> &nbsp; <img src="assets/chips/mongodb.svg" alt="MongoDB" width="100" height="28" /> &nbsp; <img src="assets/chips/redis.svg" alt="Redis" width="75" height="28" /> &nbsp; <img src="assets/chips/opensearch.svg" alt="OpenSearch" width="116" height="28" /></p>
 
-**Cloud & developer tools**
+**☁️ Cloud & developer tools**
 
 <p><img src="assets/chips/aws-lambda.svg" alt="AWS Lambda" width="122" height="28" /> &nbsp; <img src="assets/chips/docker.svg" alt="Docker" width="85" height="28" /> &nbsp; <img src="assets/chips/git.svg" alt="Git" width="60" height="28" /> &nbsp; <img src="assets/chips/github-actions.svg" alt="GitHub Actions" width="132" height="28" /> &nbsp; <img src="assets/chips/linux.svg" alt="Linux" width="75" height="28" /> &nbsp; <img src="assets/chips/postman.svg" alt="Postman" width="94" height="28" /></p>
 
-**AI & machine learning**
+**🤖 AI & machine learning**
 
 <p><img src="assets/chips/tensorflow.svg" alt="TensorFlow" width="109" height="28" /> &nbsp; <img src="assets/chips/xgboost.svg" alt="XGBoost" width="74" height="28" /> &nbsp; <img src="assets/chips/numpy.svg" alt="NumPy" width="85" height="28" /> &nbsp; <img src="assets/chips/feature-engineering.svg" alt="Feature Engineering" width="144" height="28" /></p>
 
-*Currently learning: LangGraph, agentic AI and distributed systems.*
+*🌱 Currently learning: LangGraph, agentic AI and distributed systems.*
 
-*My toolkit is a work in progress, much like everything else worth building.*
+*✨ My toolkit is a work in progress, much like everything else worth building.*
 
 ---
 
@@ -104,7 +104,7 @@ Contrary to what my terminal might suggest, I do have interests outside technolo
       <img src="assets/sudoku-preview.svg" alt="Preview of a Sudoku puzzle" width="110" />
     </td>
     <td valign="middle">
-      Up for a little brain break? Join me for a weekly Sudoku challenge and see how our scores compare. A little friendly competition makes solving puzzles even more fun!
+      🧠 Up for a little brain break? Join me for a weekly Sudoku challenge and see how our scores compare. A little friendly competition makes solving puzzles even more fun!
       <br /><br />
       <strong>🏆 My weekly benchmark</strong>
       <br />
@@ -112,7 +112,7 @@ Contrary to what my terminal might suggest, I do have interests outside technolo
       <br /><br />
       <img src="assets/status/coming-soon.svg" alt="Coming soon" width="101" height="28" />
       <br />
-      Play Sudoku →
+      🎮 Play Sudoku →
     </td>
   </tr>
 </table>
@@ -125,9 +125,9 @@ Contrary to what my terminal might suggest, I do have interests outside technolo
 
 Have an interesting project, a challenging engineering problem, a book recommendation, or a puzzle I absolutely need to solve?
 
-I'd love to hear from you!
+I'd love to hear from you! 💌
 
-<p><a href="https://www.linkedin.com/in/chitwandeepkaurpalne/"><img src="assets/contact/linkedin.svg" alt="LinkedIn" width="118" height="36" /></a> &nbsp; <a href="mailto:chitwandeepkaurpalne@gmail.com"><img src="assets/contact/email-me.svg" alt="Email me" width="123" height="36" /></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/chitwandeepkaurpalne/"><img src="assets/contact/linkedin.svg" alt="LinkedIn" width="118" height="36" /></a> &nbsp; <a href="mailto:chitwandeepkaurpalne@gmail.com"><img src="https://img.shields.io/badge/Email%20me-902F3B?style=flat-square&amp;logo=gmail&amp;logoColor=FFDAD9" alt="Email me" height="36" /></a></p>
 
 ---
 
